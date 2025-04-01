@@ -82,7 +82,22 @@ Bloco 2: Investigar como valores sociais associados a normas de gênero influenc
 Bloco 3: Investigar se a formação dos professores (especificamente, possuir mestrado) modera o efeito do tamanho das turmas no desempenho dos alunos em Língua Portuguesa, com base nos dados experimentais do Projeto STAR (Student-Teacher Achievement Ratio).
 
 📁 [Trabalho Final Micro IV 2024.2](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/Trabalho%20Final%20Micro%20IV%202024.2)  
-**Resumo**:  
+**Resumo**: Avaliar se a construção de hospitais nas microrregiões da saúde impacta a taxa de mortalidade infantil no Brasil, entre 2014 e 2019. A análise envolve:
+- Construção teórica baseada no modelo de demanda por saúde (Grossman, 1972)
+- Tratamento e integração de microdados do DataSUS e IBGE
+- Geração de estatísticas e visualizações geográficas
+- Estimativa de efeitos causais com Staggered Difference-in-Differences (DiD)
+
+---
+
+### 📈 Problemas em Economia
+
+📁 [Trabalho PEE 2025.1](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/PEE%202025.1)
+***Resumo*: Investigar como o grau de independência do Banco Central influencia a potência da política monetária, especialmente no controle da inflação, com foco no Brasil e comparações internacionais. A análise envolve:
+- Fundamentação teórica em modelos Novo-Keynesianos
+- Construção de base de dados com indicadores macroeconômicos e institucionais
+- Visualizações descritivas e exploratórias
+- Avaliação empírica com base em correlações e classificações institucionais
 
 ---
 
