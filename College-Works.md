@@ -114,7 +114,7 @@ Avaliar se a construção de hospitais nas microrregiões da saúde impacta a ta
 ### 📈 Problemas em Economia
 
 📁 [Trabalho PEE 2025.1](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/PEE%202025.1)
-***Resumo**: 
+**Resumo**: 
 
 Investigar como o grau de independência do Banco Central influencia a potência da política monetária, especialmente no controle da inflação, com foco no Brasil e comparações internacionais. A análise envolve:
 - Fundamentação teórica em modelos Novo-Keynesianos
