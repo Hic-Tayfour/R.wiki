@@ -13,7 +13,7 @@
 ---
 
 ## 🎓 College Works
-- [📊 Estatística I](College-Works/Estatistica-I)
+- [📊 Estatística I](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%201%202023.1)
 - [📈 Estatística II](College-Works/Estatística-II)
 - [📉 Econometria](College-Works/Econometria)
 - [⏱️ Econometria Avançada (Séries Temporais)](College-Works/Econometria-Avançada-Séries-Temporais)
