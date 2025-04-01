@@ -19,14 +19,16 @@ Aplicação de **medidas de dispersão** (variância, desvio padrão) e **medida
 ### 📈 Estatística II
 
 📁 [APS 2 2023.2](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%202%202023.2)  
-**Resumo**: Analisar se diferentes textos motivadores impactam a disposição dos indivíduos em pagar mais por produtos orgânicos, com base em dados de questionário aplicado nas turmas A, B, C e D. A análise envolve:
+**Resumo**: 
+Analisar se diferentes textos motivadores impactam a disposição dos indivíduos em pagar mais por produtos orgânicos, com base em dados de questionário aplicado nas turmas A, B, C e D. A análise envolve:
 - Limpeza e padronização dos dados
 - Cálculos descritivos (preço, idade, sexo, escolaridade)
 - Análises comparativas entre grupos (texto, sexo, idade, escolaridade)
 - Visualizações com histogramas, boxplots e gráficos de dispersão
 
 📁 [APS 3 2023.2](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%203%202023.2)  
-**Resumo**: Investigar, por meio de **técnicas inferenciais**, se diferentes tipos de texto influenciam a **disposição a pagar por produtos orgânicos**, além de explorar relações entre as respostas e o conteúdo lido.
+**Resumo**: 
+Investigar, por meio de **técnicas inferenciais**, se diferentes tipos de texto influenciam a **disposição a pagar por produtos orgânicos**, além de explorar relações entre as respostas e o conteúdo lido.
 
 📁 [Data Analysis](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/Data%20Analysis)  
 **Resumo**:  
@@ -37,20 +39,24 @@ Scripts livres para exploração de dados usando `ggplot2`, `dplyr` e visualiza�
 ### 📊 Econometria
 
 📁 [APS 2 2024.1](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%202%202024.1)  
-**Resumo**: Investigar, por meio de análise exploratória e preparação para modelos econométricos, a relação entre **criminalidade (homicídios)** e variáveis socioeconômicas nos estados norte-americanos, com foco especial na influência da **licença obrigatória para posse de armas** (`Lice`). A análise compara estatísticas, distribuições e correlações entre estados **com** e **sem exigência de licença**.
+**Resumo**: 
+Investigar, por meio de análise exploratória e preparação para modelos econométricos, a relação entre **criminalidade (homicídios)** e variáveis socioeconômicas nos estados norte-americanos, com foco especial na influência da **licença obrigatória para posse de armas** (`Lice`). A análise compara estatísticas, distribuições e correlações entre estados **com** e **sem exigência de licença**.
  
 📁 [APS 3 2024.1](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%203%202024.1)  
-**Resumo**: Investigar os determinantes da taxa de homicídios nos estados norte-americanos utilizando **modelos de regressão linear**, com foco na relação entre criminalidade e fatores socioeconômicos como **armas, PIB per capita, urbanização, policiamento e desigualdade**. O trabalho realiza análises de resíduos, testes de hipóteses e previsões a partir do modelo ajustado.
+**Resumo**: 
+Investigar os determinantes da taxa de homicídios nos estados norte-americanos utilizando **modelos de regressão linear**, com foco na relação entre criminalidade e fatores socioeconômicos como **armas, PIB per capita, urbanização, policiamento e desigualdade**. O trabalho realiza análises de resíduos, testes de hipóteses e previsões a partir do modelo ajustado.
 
 ---
 
 ### ⏱️ Econometria Avançada (Séries Temporais)
 
 📁 [APS 1 2024.2 (Time Series)](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%201%202024.2%20(Time%20Series))  
-**Resumo**: Estimar e analisar a **duração dos ciclos econômicos** do Brasil e dos Estados Unidos, utilizando modelos AR(p) sobre a série de **taxa de crescimento do PIB real trimestral**, com base em dados dessazonalizados e ajustados.
+**Resumo**: 
+Estimar e analisar a **duração dos ciclos econômicos** do Brasil e dos Estados Unidos, utilizando modelos AR(p) sobre a série de **taxa de crescimento do PIB real trimestral**, com base em dados dessazonalizados e ajustados.
 
 📁 [APS 2 2024.2 (Time Series)](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%202%202024.2%20(Time%20Series))  
-**Resumo**: Avaliar, com ferramentas de séries temporais, se as ações da **Vale S.A.** devem ser incluídas na carteira de um investidor, considerando sua relação com o preço do **minério de ferro** no mercado internacional.
+**Resumo**: 
+Avaliar, com ferramentas de séries temporais, se as ações da **Vale S.A.** devem ser incluídas na carteira de um investidor, considerando sua relação com o preço do **minério de ferro** no mercado internacional.
 
 ---
 
@@ -82,7 +88,8 @@ Bloco 2: Investigar como valores sociais associados a normas de gênero influenc
 Bloco 3: Investigar se a formação dos professores (especificamente, possuir mestrado) modera o efeito do tamanho das turmas no desempenho dos alunos em Língua Portuguesa, com base nos dados experimentais do Projeto STAR (Student-Teacher Achievement Ratio).
 
 📁 [Trabalho Final Micro IV 2024.2](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/Trabalho%20Final%20Micro%20IV%202024.2)  
-**Resumo**: Avaliar se a construção de hospitais nas microrregiões da saúde impacta a taxa de mortalidade infantil no Brasil, entre 2014 e 2019. A análise envolve:
+**Resumo**: 
+Avaliar se a construção de hospitais nas microrregiões da saúde impacta a taxa de mortalidade infantil no Brasil, entre 2014 e 2019. A análise envolve:
 - Construção teórica baseada no modelo de demanda por saúde (Grossman, 1972)
 - Tratamento e integração de microdados do DataSUS e IBGE
 - Geração de estatísticas e visualizações geográficas
@@ -93,7 +100,8 @@ Bloco 3: Investigar se a formação dos professores (especificamente, possuir me
 ### 📈 Problemas em Economia
 
 📁 [Trabalho PEE 2025.1](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/PEE%202025.1)
-***Resumo*: Investigar como o grau de independência do Banco Central influencia a potência da política monetária, especialmente no controle da inflação, com foco no Brasil e comparações internacionais. A análise envolve:
+***Resumo*: 
+Investigar como o grau de independência do Banco Central influencia a potência da política monetária, especialmente no controle da inflação, com foco no Brasil e comparações internacionais. A análise envolve:
 - Fundamentação teórica em modelos Novo-Keynesianos
 - Construção de base de dados com indicadores macroeconômicos e institucionais
 - Visualizações descritivas e exploratórias
