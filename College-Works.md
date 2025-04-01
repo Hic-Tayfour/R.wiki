@@ -19,12 +19,14 @@ Aplicação de **medidas de dispersão** (variância, desvio padrão) e **medida
 ### 📈 Estatística II
 
 📁 [APS 2 2023.2](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%202%202023.2)  
-**Resumo**:  
-Estimativas de parâmetros populacionais com intervalos de confiança e discussão de margem de erro. Cálculo com variância conhecida e desconhecida.
+**Resumo**: Analisar se diferentes textos motivadores impactam a disposição dos indivíduos em pagar mais por produtos orgânicos, com base em dados de questionário aplicado nas turmas A, B, C e D. A análise envolve:
+- Limpeza e padronização dos dados
+- Cálculos descritivos (preço, idade, sexo, escolaridade)
+- Análises comparativas entre grupos (texto, sexo, idade, escolaridade)
+- Visualizações com histogramas, boxplots e gráficos de dispersão
 
 📁 [APS 3 2023.2](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%203%202023.2)  
-**Resumo**:  
-Aplicando testes de hipóteses para médias populacionais, com definição de H0/H1, valor-p, decisão e interpretação.
+**Resumo**: Investigar, por meio de **técnicas inferenciais**, se diferentes tipos de texto influenciam a **disposição a pagar por produtos orgânicos**, além de explorar relações entre as respostas e o conteúdo lido.
 
 📁 [Data Analysis](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/Data%20Analysis)  
 **Resumo**:  
@@ -35,23 +37,20 @@ Scripts livres para exploração de dados usando `ggplot2`, `dplyr` e visualiza�
 ### 📊 Econometria
 
 📁 [APS 2 2024.1](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%202%202024.1)  
-**Resumo**:  
-Análise descritiva estruturada a partir de uma base em Excel. Interpretação detalhada das variáveis e alinhamento com a pergunta de pesquisa definida anteriormente.
-
+**Resumo**: Investigar, por meio de análise exploratória e preparação para modelos econométricos, a relação entre **criminalidade (homicídios)** e variáveis socioeconômicas nos estados norte-americanos, com foco especial na influência da **licença obrigatória para posse de armas** (`Lice`). A análise compara estatísticas, distribuições e correlações entre estados **com** e **sem exigência de licença**.
+ 
 📁 [APS 3 2024.1](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%203%202024.1)  
-**Resumo**:  
-Construção e interpretação de um modelo de regressão linear, com análise de resíduos e validação do modelo dentro do contexto da pesquisa.
+**Resumo**: Investigar os determinantes da taxa de homicídios nos estados norte-americanos utilizando **modelos de regressão linear**, com foco na relação entre criminalidade e fatores socioeconômicos como **armas, PIB per capita, urbanização, policiamento e desigualdade**. O trabalho realiza análises de resíduos, testes de hipóteses e previsões a partir do modelo ajustado.
 
 ---
 
 ### ⏱️ Econometria Avançada (Séries Temporais)
 
 📁 [APS 1 2024.2 (Time Series)](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%201%202024.2%20(Time%20Series))  
-**Resumo**:  
-Aplicação de técnicas de séries temporais sobre PIBs do Brasil e EUA: testes de estacionariedade, decomposição, médias móveis e interpretação econômica dos padrões observados.
+**Resumo**: Estimar e analisar a **duração dos ciclos econômicos** do Brasil e dos Estados Unidos, utilizando modelos AR(p) sobre a série de **taxa de crescimento do PIB real trimestral**, com base em dados dessazonalizados e ajustados.
 
 📁 [APS 2 2024.2 (Time Series)](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%202%202024.2%20(Time%20Series))  
-**Resumo**:  
+**Resumo**: Avaliar, com ferramentas de séries temporais, se as ações da **Vale S.A.** devem ser incluídas na carteira de um investidor, considerando sua relação com o preço do **minério de ferro** no mercado internacional.
 
 ---
 
@@ -59,7 +58,12 @@ Aplicação de técnicas de séries temporais sobre PIBs do Brasil e EUA: testes
 
 📁 [APS 1 2024.2 (Mod Pred)](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%201%202024.2%20(Mod%20Pred))  
 **Resumo**:  
-Dois estudos aplicados usando `tidymodels`: um para **classificação de churn** (evasão de clientes) e outro para **regressão de preços de carros usados**. Inclui engenharia de features, ajuste e avaliação de modelos.
+Aplicar métodos de aprendizado supervisionado para resolver dois problemas reais:
+1. **Classificação de churn bancário** (clientes que cancelam ou não um serviço).
+2. **Regressão de preços de carros usados** da marca Mercedes.
+
+Além disso, o relatório discute detalhadamente o funcionamento das **Random Forests**, com ênfase em conceitos como bagging, aleatorização de splits, erro out-of-bag, entre outros.
+
 
 ---
 
@@ -67,15 +71,15 @@ Dois estudos aplicados usando `tidymodels`: um para **classificação de churn**
 
 📁 [APS 1 2024.2](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%201%202024.2)  
 **Resumo**:  
-Bloco 1: exploração de bases `.dta` com foco em comportamento da firma. Análise descritiva e visual com `quarto` e R base.
+Bloco 1: Analisar o impacto das **leis Right-to-Carry (RTC)** sobre a taxa de crimes contra a propriedade nos estados norte-americanos, utilizando modelos de dados em painel entre 1977 e 2014.
 
 📁 [APS 2 2024.2](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%202%202024.2)  
 **Resumo**:  
-Bloco 2: análise exploratória de dados da World Values Survey, focando em preferências do consumidor. Visualização e interpretação econômica com `.qmd`.
+Bloco 2: Investigar como valores sociais associados a normas de gênero influenciam o bem-estar subjetivo, mensurado por uma variável binária de felicidade, com base nos dados da pesquisa **World Values Survey (WVS)**.
 
 📁 [APS 3 2024.2](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%203%202024.2)  
 **Resumo**:  
-Bloco 3: regressão linear aplicada à educação usando base STAR. Relaciona tamanho de turma com desempenho dos alunos.
+Bloco 3: Investigar se a formação dos professores (especificamente, possuir mestrado) modera o efeito do tamanho das turmas no desempenho dos alunos em Língua Portuguesa, com base nos dados experimentais do Projeto STAR (Student-Teacher Achievement Ratio).
 
 📁 [Trabalho Final Micro IV 2024.2](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/Trabalho%20Final%20Micro%20IV%202024.2)  
 **Resumo**:  
