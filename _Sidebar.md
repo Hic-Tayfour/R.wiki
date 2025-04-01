@@ -22,3 +22,8 @@
 - [📈 Problemas em Economia](College-Works#-problemas-em-economia)  
 
 ---
+
+## 📚 College Studies
+- [📘 Zerando o Livro R para Data Science](College-Studies#-zerando-o-livro-r-para-data-science)
+- [📦 Bibliotecas que usei na Faculdade](College-Studies#-bibliotecas-que-usei-na-faculdade)
+- [🧾 Zerando Livro em R.R](College-Studies#-zerando-livro-em-rr)
