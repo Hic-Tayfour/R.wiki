@@ -7,7 +7,7 @@
 - [📁 College Studies](College-Studies)
 - [📁 College Works](College-Works)
 - [📄 Documentação e Políticas](Home#-documentação-e-políticas)
-- [🛠️ Tecnologias e Linguagem](Home#-tecnologias-e-linguagem)
+- [🛠️ Tecnologias e Linguagem](https://github.com/Hic-Tayfour/R/wiki#-tecnologias-e-linguagem)
 - [✍️ Como Contribuir](Home#-como-contribuir)
 
 ---
