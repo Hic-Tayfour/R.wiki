@@ -12,12 +12,13 @@
 
 ---
 
-## 🎓 College Works
-- [📊 Estatística I](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%201%202023.1)
-- [📈 Estatística II](College-Works/Estatística-II)
-- [📉 Econometria](College-Works/Econometria)
-- [⏱️ Econometria Avançada (Séries Temporais)](College-Works/Econometria-Avançada-Séries-Temporais)
-- [🤖 Modelagem Preditiva](College-Works/Modelagem-Preditiva)
-- [🧬 Microeconomia IV](College-Works/Microeconomia-IV)
-- [📈 Problemas em Economia](College-Works/Problemas-em-Economia)
+## 🎓 College Works  
+- [📊 Estatística I](College-Works#-estat%C3%ADstica-i)  
+- [📈 Estatística II](College-Works#-estat%C3%ADstica-ii)  
+- [📉 Econometria](College-Works#-econometria)  
+- [⏱️ Econometria Avançada (Séries Temporais)](College-Works#-econometria-avan%C3%A7ada-s%C3%A9ries-temporais)  
+- [🤖 Modelagem Preditiva](College-Works#-modelagem-preditiva)  
+- [🧬 Microeconomia IV](College-Works#-microeconomia-iv)  
+- [📈 Problemas em Economia](College-Works#-problemas-em-economia)  
 
+---
