@@ -34,7 +34,7 @@ Contém **trabalhos, exercícios e projetos desenvolvidos ao longo dos cursos**.
 
 ## 🛠️ Tecnologias e Linguagem
 
-Este repositório é inteiramente baseado na linguagem **R**, com suporte a bibliotecas do **tidyverse**, `ggplot2`, `dplyr`, `tidymodels`, entre outras. Para visualização, transformação e modelagem, seguimos princípios do *data science reproducível*.
+Este repositório é inteiramente baseado na linguagem **R**, com suporte a bibliotecas do `tidyverse`, `ggplot2`, `dplyr`, `tidymodels`, entre outras. Para visualização, transformação e modelagem, seguimos princípios do *data science reproducível*.
 
 ---
 
