@@ -13,7 +13,7 @@
 ---
 
 ## 🎓 College Works
-- [📊 Estatística I](College-Works/Estatística-I)
+- [📊 Estatística I](College-Works/Estatistica-I)
 - [📈 Estatística II](College-Works/Estatística-II)
 - [📉 Econometria](College-Works/Econometria)
 - [⏱️ Econometria Avançada (Séries Temporais)](College-Works/Econometria-Avançada-Séries-Temporais)
