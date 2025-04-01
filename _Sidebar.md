@@ -6,9 +6,9 @@
 ## 🗂️ Estrutura do Projeto
 - [📁 College Studies](College-Studies)
 - [📁 College Works](College-Works)
-- [📄 Documentação e Políticas](Documentação-e-Políticas)
-- [🛠️ Tecnologias e Linguagem](Tecnologias-e-Linguagem)
-- [✍️ Como Contribuir](Como-Contribuir)
+- [📄 Documentação e Políticas](Home#-documentação-e-políticas)
+- [🛠️ Tecnologias e Linguagem](Home#-tecnologias-e-linguagem)
+- [✍️ Como Contribuir](Home#-como-contribuir)
 
 ---
 
