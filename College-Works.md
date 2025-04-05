@@ -69,7 +69,7 @@ Avaliar, com ferramentas de séries temporais, se as ações da **Vale S.A.** de
 
 ---
 
-### 🤖 Modelagem Preditiva
+###  🤖 Modelagem Preditiva
 
 📁 [APS 1 2024.2 (Mod Pred)](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%201%202024.2%20(Mod%20Pred))  
 **Resumo**:  
@@ -124,5 +124,21 @@ Investigar como o grau de independência do Banco Central influencia a potência
 - Avaliação empírica com base em correlações e classificações institucionais
 
 ---
+
+### 🤖📈⏱️🧬 TCC
+
+#### TCC-1 (2025.2)
+
+📁 [Pasta 1](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/)
+
+**Resumo**:
+
+#### TCC-2 (2026.1)
+
+📁 [Pasta 2](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/)
+
+**Resumo**:
+
+--- 
 
 📄 *Essa Wiki segue em expansão. Contribuições com novos arquivos, organizações temáticas ou resumos são bem-vindas!*
