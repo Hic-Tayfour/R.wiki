@@ -29,8 +29,23 @@ Estudo completo do livro _R for Data Science_, disponível gratuitamente [neste 
 📁 [Bibliotecas que usei na Faculdade.R](https://github.com/Hic-Tayfour/R/blob/main/College%20Studies/Bibliotecas%20que%20usei%20na%20Faculdade.R)  
 **Resumo**:  
 
-Lista com os principais pacotes utilizados nos trabalhos acadêmicos, como `ggplot2`, `dplyr`, `janitor`, `lubridate`, `broom`, entre outros. Serve como referência rápida para projetos em R durante a graduação e estudos pessoais. Com as bibliotecas agrupadas por utilidades gerais, uma breve descrição do seu uso e o link de seu manual oficial.
+Este script em R apresenta uma curadoria das principais bibliotecas utilizadas ao longo da graduação, organizadas de forma temática para facilitar seu uso em análises acadêmicas, projetos pessoais e científicos. Ele funciona como um repositório de referência rápida, agrupando as bibliotecas por finalidade e oferecendo o link direto para sua documentação oficial.
 
+#### 📦 Tópicos contemplados
+
+1. **Leitura e Manipulação de Dados** – Importação, transformação e estruturação de dados.  
+2. **Estatísticas Descritivas e Testes** – Estatísticas básicas, medidas de dispersão e testes de normalidade.  
+3. **Modelagem e Testes Estatísticos** – Modelos lineares, dados em painel, testes de hipótese, entre outros.  
+4. **Diferenças em Diferenças** – Estimação de efeitos causais via modelos did.  
+5. **Visualização de Dados** – Gráficos estáticos, interativos, animados e prontos para publicação.  
+6. **Séries Temporais e Financeiras** – Manipulação, modelagem e análise de séries econômicas e financeiras.  
+7. **Machine Learning** – Ferramentas para classificação, regressão, validação cruzada e redes neurais.  
+8. **Tabelas e Relatórios** – Geração de tabelas formatadas, interativas e exportáveis.  
+9. **Web Scraping e JSON** – Coleta automatizada de dados da web e manipulação de estruturas JSON.  
+10. **Dados Públicos e Geográficos** – Acesso a APIs oficiais brasileiras e dados geoespaciais.  
+11. **Conjuntos de Dados para Exemplos** – Bases clássicas para prática, ensino e testes de código.  
+
+O script atualmente contém **86 bibliotecas** distribuídas entre os 11 tópicos mencionados.
 ---
 
 ### 🧾 Zerando Livro em R.R
