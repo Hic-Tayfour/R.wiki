@@ -133,6 +133,8 @@ Investigar como o grau de independência do Banco Central influencia a potência
 
 **Resumo**: 
 
+Não tem programação nessa aps.
+
 
 
 ---
