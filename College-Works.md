@@ -125,20 +125,6 @@ Investigar como o grau de independência do Banco Central influencia a potência
 
 ---
 
-
-### 🌎 Comércio internacional
-
-
-📁 [APS 1 -2025.1](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/APS%201%202025.1) 
-
-**Resumo**: 
-
-Não tem programação nessa aps.
-
-
-
----
-
 ### 🤖📈⏱️🧬 TCC
 
 #### TCC-1 (2025.2)
