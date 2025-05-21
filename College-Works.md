@@ -117,7 +117,7 @@ Avaliar se a construção de hospitais nas microrregiões da saúde impacta a ta
 
 **Resumo**: 
 
-Investigar como o grau de independência do Banco Central influencia a potência da política monetária, especialmente no controle da inflação, com foco no Brasil e comparações internacionais. A análise envolve:
+Investigar como o grau de independência do Banco Central influencia a potência da política monetária, especialmente no controle da inflação. A análise envolve:
 - Fundamentação teórica em modelos Novo-Keynesianos
 - Construção de base de dados com indicadores macroeconômicos e institucionais
 - Visualizações descritivas e exploratórias
