@@ -2,4 +2,4 @@
 📁 Veja também o repositório principal: [R](https://github.com/Hic-Tayfour/R)
 
 🧠 Repositório acadêmico de dados econômicos para estudos, projetos e análises.  
-© 2025 Hicham Tayfour
+© 2025 Hicham Tayfour		
