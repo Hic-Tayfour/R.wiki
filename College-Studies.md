@@ -74,5 +74,6 @@ Tradução integral da documentação oficial do **Double Machine Learning** par
 7. **Variáveis Instrumentais** – Identificação causal com PLIV e modelos interativos.  
 8. **Bootstrap e Inferência** – Intervalos de confiança e testes de hipóteses robustos.  
 
+
 O material serve como **referência técnica completa** para pesquisadores, estudantes e profissionais interessados em métodos causais que combinam aprendizado de máquina com rigor econométrico.
 ---
