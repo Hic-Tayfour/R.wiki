@@ -56,3 +56,23 @@ O script atualmente contém **86 bibliotecas** distribuídas entre os 11 tópico
 Script complementar utilizado no meu primeiro contato com o R na faculdade no curso de Estatística I. Pode incluir versões alternativas de códigos, testes com funções ou anotações livres durante o aprendizado.
 
 ---
+
+### 🤖 Tradução Completa DoubleML
+
+📁 [Tradução Completa DoubleML](https://github.com/Hic-Tayfour/R/tree/main/College%20Studies/Tradução%20Completa%20DoubleML)  
+
+**Resumo**:  
+Tradução integral da documentação oficial do **Double Machine Learning** para português, baseada na documentação disponível em [docs.doubleml.org](https://docs.doubleml.org/stable/index.html). O material combina Machine Learning e Econometria robusta para inferência causal, democratizando o acesso a métodos causais avançados para a comunidade de língua portuguesa.
+
+#### 📂 Conteúdo traduzido
+1. **Guia do Usuário Completo** – Conceitos fundamentais, algoritmos DML1/DML2 e cross-fitting.  
+2. **Funções Score** – Ortogonalidade de Neyman e estimação robusta para todos os modelos.  
+3. **Modelos Implementados** – PLR, PLIV, IRM, DiD, SSM com exemplos práticos.  
+4. **Casos de Estudo em R** – Aplicações financeiras, médicas, econométricas e de políticas públicas.  
+5. **Clusterização Robusta** – Inferência válida com dados correlacionados (one-way e two-way).  
+6. **Seleção Amostral** – Métodos para dados ausentes (MAR e não-ignorável).  
+7. **Variáveis Instrumentais** – Identificação causal com PLIV e modelos interativos.  
+8. **Bootstrap e Inferência** – Intervalos de confiança e testes de hipóteses robustos.  
+
+O material serve como **referência técnica completa** para pesquisadores, estudantes e profissionais interessados em métodos causais que combinam aprendizado de máquina com rigor econométrico.
+---
