@@ -127,15 +127,9 @@ Investigar como o grau de independência do Banco Central influencia a potência
 
 ### 🤖📈⏱️🧬 TCC
 
-#### TCC-1 (2025.2)
+#### TCC (2025.2-2026.1)
 
-📁 [TCC - 1](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/TCC%20-%201)
-
-**Resumo**:
-
-#### TCC-2 (2026.1)
-
-📁 [Pasta 2](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/)
+📁 [TCC - 1](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/TCC%20(2025.2%20-%202026.1))
 
 **Resumo**:
 
