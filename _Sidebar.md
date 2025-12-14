@@ -20,6 +20,7 @@
 - [🤖 Modelagem Preditiva](College-Works#-modelagem-preditiva)  
 - [🧬 Microeconomia IV](College-Works#-microeconomia-iv)  
 - [📈 Problemas em Economia](College-Works#-problemas-em-economia)  
+- [📈 Algotrading](College-Works#-algotrading)
 - [🤖📈⏱️🧬 TCC](College-Works#%EF%B8%8F-tcc)
 
 ---
