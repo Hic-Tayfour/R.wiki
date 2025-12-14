@@ -76,4 +76,6 @@ Tradução integral da documentação oficial do **Double Machine Learning** par
 
 
 O material serve como **referência técnica completa** para pesquisadores, estudantes e profissionais interessados em métodos causais que combinam aprendizado de máquina com rigor econométrico.
+
+
 ---
