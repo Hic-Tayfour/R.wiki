@@ -125,6 +125,22 @@ Investigar como o grau de independência do Banco Central influencia a potência
 
 ---
 
+### 📈 Algotrading
+
+📁 [Algotrading 2025.2](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/Algotrading%202025.2)
+
+**Resumo**:
+
+Desenvolvimento e avaliação de estratégias de **algotrading baseadas em otimização de portfólios**, integrando métodos clássicos de Média-Variância com **Machine Learning e Deep Learning** para identificação de regimes de mercado. O trabalho envolve:
+
+* Fundamentação teórica em otimização de portfólios (GMV e MSR)
+* Construção de base de dados multiativos (ações, ETFs, commodities, criptomoedas e ativo livre de risco)
+* Engenharia de *features* com indicadores técnicos e volatilidade condicional (eGARCH)
+* Classificação de regimes de mercado (Alta, Baixa e Lateralização) via MLP e LSTM
+* Backtesting de estratégias com rebalanceamento fixo e abordagem híbrida com gatilho tático baseado em ML
+
+---
+
 ### 🤖📈⏱️🧬 TCC
 
 #### TCC (2025.2-2026.1)
