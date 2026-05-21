@@ -1,6 +1,7 @@
 # 📘 Bem-vindo à Wiki do Projeto R
 
 Este repositório centraliza materiais acadêmicos, estudos e projetos desenvolvidos em **R**, com foco em economia aplicada, estatística, econometria, inferência causal, séries temporais, Machine Learning e ciência de dados reproduzível.
+
 ---
 
 ## 📂 Estrutura do Repositório
