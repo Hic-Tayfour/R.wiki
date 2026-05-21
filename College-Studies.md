@@ -7,6 +7,7 @@ Reúne materiais de estudo, guias técnicos e scripts de apoio criados fora das 
 - Modelos de gráficos e tabelas no padrão *The Economist*
 - Curadoria de bibliotecas usadas na graduação
 - Scripts de apoio para paletas de cores, Unicode e boas práticas em R
+
 ---
 
 ### 📘 Zerando o Livro *R para Data Science*
@@ -51,6 +52,7 @@ Este script em R apresenta uma curadoria das principais bibliotecas utilizadas a
 11. **Conjuntos de Dados para Exemplos** – Bases clássicas para prática, ensino e testes de código.  
 
 O script atualmente contém **86 bibliotecas** distribuídas entre os 11 tópicos mencionados.
+
 ---
 
 ### 🧾 Zerando Livro em R.R
