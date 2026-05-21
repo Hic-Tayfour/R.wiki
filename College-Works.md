@@ -1,6 +1,15 @@
 # 🎓 College Works
 
-A pasta **College Works** organiza os trabalhos práticos desenvolvidos ao longo da graduação, divididos por disciplina e semestre. Os arquivos incluem códigos em R, relatórios `.qmd`/`.Rmd`, bases de dados e scripts estruturados segundo as demandas de cada curso.
+Contém trabalhos, exercícios e projetos acadêmicos desenvolvidos ao longo da graduação. Inclui códigos `.R`, relatórios, bases de dados e análises aplicadas em:
+
+- Estatística I e II
+- Econometria e séries temporais
+- Microeconomia IV
+- Modelagem preditiva
+- Problemas em Economia
+- Algotrading
+- R para Ciência de Dados
+- Trabalho de Conclusão de Curso
 
 ---
 
@@ -141,14 +150,26 @@ Desenvolvimento e avaliação de estratégias de **algotrading baseadas em otimi
 
 ---
 
-### 🤖📈⏱️🧬 TCC
+### 📘 Trabalho de Conclusão de Curso
 
-#### TCC (2025.2-2026.1)
-
-📁 [TCC](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/TCC%20(2025.2%20-%202026.1))
+📁 [TCC (2025.2 - 2026.1)](https://github.com/Hic-Tayfour/R/tree/main/College%20Works/TCC%20(2025.2%20-%202026.1))
 
 **Resumo**:
 
---- 
+Aplicação de **Predição Conformal Ponderada** (*Weighted Conformal Prediction - WCP*) à estimação de incerteza do **Efeito de Tratamento Individual (ITE)**.
+
+A metodologia trata a inferência causal contrafactual como um problema de predição sob deslocamento de covariadas, usando o Escore de Propensão para reponderar resíduos de calibração e construir intervalos com validade marginal em amostras finitas.
+
+O projeto inclui:
+
+- Simulações com quatro DGPs, incluindo o desenho de Lei & Candès
+- Comparação entre PS conhecido e PS estimado
+- Aplicações reais nas bases STAR Tennessee e Health Insurance (HI)
+- Modelos Random Forest, QRF, BART, RF Normalizada e CatBoost Quantílico
+- Métricas de cobertura do ITE, cobertura do zero, largura média e proporção de intervalos infinitos
+
+A principal conclusão é que a WCP funciona como ferramenta rigorosa de auditoria da incerteza causal. Quando há suporte comum, os intervalos podem ser informativos; quando há violação de positividade, a garantia de cobertura pode exigir intervalos largos, infinitos ou inconclusivos.
+
+---
 
 📄 *Essa Wiki segue em expansão. Contribuições com novos arquivos, organizações temáticas ou resumos são bem-vindas!*

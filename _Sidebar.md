@@ -21,14 +21,17 @@
 - [🧬 Microeconomia IV](College-Works#-microeconomia-iv)  
 - [📈 Problemas em Economia](College-Works#-problemas-em-economia)  
 - [📈 Algotrading](College-Works#-algotrading)
-- [🤖📈⏱️🧬 TCC](College-Works#%EF%B8%8F-tcc)
+- [📚 R para Ciência de Dados](College-Works#-r-para-ciência-de-dados)
+- [📘 Trabalho de Conclusão de Curso](College-Works#-trabalho-de-conclusão-de-curso)
 
 ---
 
 ## 📚 College Studies
-- [📘 Zerando o Livro R para Data Science](College-Studies#-zerando-o-livro-r-para-data-science)
-- [📦 Bibliotecas que usei na Faculdade](College-Studies#-bibliotecas-que-usei-na-faculdade)
-- [🧾 Zerando Livro em R.R](College-Studies#-zerando-livro-em-rr)
-- [🤖 Tradução Completa DoubleML](College-Studies#-tradução-completa-doubleml)
+- [📘 R para Data Science](College-Studies#-r-para-data-science)
+- [📦 Bibliotecas da Faculdade](College-Studies#-bibliotecas-da-faculdade)
+- [🎨 Paletas, Unicode e Apoio](College-Studies#-paletas-unicode-e-apoio)
+- [📊 The Economist Graph Model](College-Studies#-the-economist-graph-model)
+- [📋 The Economist Table Model](College-Studies#-the-economist-table-model)
+- [🤖 Zerando o DoubleML](College-Studies#-zerando-o-doubleml)
 
 

@@ -1,7 +1,12 @@
 # 📚 College Studies
 
-A pasta **College Studies** reúne estudos complementares em R desenvolvidos fora das disciplinas regulares da graduação. Os conteúdos foram criados com o objetivo de aprofundar o domínio em análise de dados, visualização, modelagem e boas práticas de programação. Os materiais incluem scripts comentados, apostilas e exercícios baseados em livros consagrados.
+Reúne materiais de estudo, guias técnicos e scripts de apoio criados fora das entregas formais das disciplinas. Inclui:
 
+- Estudos do livro *R for Data Science*
+- Tradução e adaptação de materiais de Double Machine Learning
+- Modelos de gráficos e tabelas no padrão *The Economist*
+- Curadoria de bibliotecas usadas na graduação
+- Scripts de apoio para paletas de cores, Unicode e boas práticas em R
 ---
 
 ### 📘 Zerando o Livro *R para Data Science*
@@ -57,25 +62,27 @@ Script complementar utilizado no meu primeiro contato com o R na faculdade no cu
 
 ---
 
-### 🤖 Tradução Completa DoubleML
+### 📊 The Economist Graph Model
 
-📁 [Tradução Completa DoubleML](https://github.com/Hic-Tayfour/R/tree/main/College%20Studies/Tradução%20Completa%20DoubleML)  
+📁 [The Economist Graph Model](https://github.com/Hic-Tayfour/R/tree/main/College%20Studies/The%20Economist%20Graph%20Model)  
 
 **Resumo**:  
-Tradução integral da documentação oficial do **Double Machine Learning** para português, baseada na documentação disponível em [docs.doubleml.org](https://docs.doubleml.org/stable/index.html). O material combina Machine Learning e Econometria robusta para inferência causal, democratizando o acesso a métodos causais avançados para a comunidade de língua portuguesa.
-
-#### 📂 Conteúdo traduzido
-1. **Guia do Usuário Completo** – Conceitos fundamentais, algoritmos DML1/DML2 e cross-fitting.  
-2. **Funções Score** – Ortogonalidade de Neyman e estimação robusta para todos os modelos.  
-3. **Modelos Implementados** – PLR, PLIV, IRM, DiD, SSM com exemplos práticos.  
-4. **Casos de Estudo em R** – Aplicações financeiras, médicas, econométricas e de políticas públicas.  
-5. **Clusterização Robusta** – Inferência válida com dados correlacionados (one-way e two-way).  
-6. **Seleção Amostral** – Métodos para dados ausentes (MAR e não-ignorável).  
-7. **Variáveis Instrumentais** – Identificação causal com PLIV e modelos interativos.  
-8. **Bootstrap e Inferência** – Intervalos de confiança e testes de hipóteses robustos.  
-
-
-O material serve como **referência técnica completa** para pesquisadores, estudantes e profissionais interessados em métodos causais que combinam aprendizado de máquina com rigor econométrico.
-
+Projeto dedicado a recriar e padronizar gráficos no estilo da revista *The Economist*. Inclui paletas, tema base, escalas auxiliares e funções para gráficos de barras, linhas, dispersão, pizza, rosca, timelines e outros formatos.
 
 ---
+
+### 📋 The Economist Table Model
+
+📁 [The Economist Table Model](https://github.com/Hic-Tayfour/R/tree/main/College%20Studies/The%20Economist%20Table%20Model)  
+
+**Resumo**:  
+Projeto para criação de tabelas no padrão *The Economist* usando `gt`, `htmltools` e recursos HTML/SVG. Inclui temas limpos, tabelas com mini-gráficos integrados, barras horizontais, donuts, matrizes de pontos e exemplos prontos para uso.
+
+---
+
+### 🤖 Zerando o DoubleML
+
+📁 [Zerando o DoubleML](https://github.com/Hic-Tayfour/R/tree/main/College%20Studies/Zerando%20o%20DoubleML)  
+
+**Resumo**:  
+Tradução e adaptação da documentação oficial do **DoubleML** para português, com foco em **Double Machine Learning** e **inferência causal**. O material cobre modelos PLR, PLIV, IRM, DiD, funções score, ortogonalidade de Neyman, cross-fitting, bootstrap, variáveis instrumentais e estudos de caso em R.
